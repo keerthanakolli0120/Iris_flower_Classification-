@@ -17,7 +17,7 @@ using Machine Learning (KNN Algorithm).
 - matplotlib
 - scikit-learn
 
-## Accuracy
+## Model Accuracy
 
 100%
 
@@ -32,3 +32,24 @@ Input:
 Output:
 
 Setosa
+
+## Project Structure
+
+Iris_flower_Classification/
+│── iris.py
+│── graph.png
+│── README.md
+│── requirements.txt
+
+## Algorithm Used
+
+K-Nearest Neighbors (KNN)
+
+## Author
+
+Keerthana Kolli
+
+
+
+
+
